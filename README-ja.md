@@ -9,6 +9,8 @@ TRBMS は、行番号を自然数から $\omega^2$ 未満の順序数に拡げ�
 
 強さの対応は**予想**です。新しい部分の強さも、整礎性も、ここでは証明していません。
 
+**Web 版の展開器：** https://koteitan.github.io/transfinite-row-bms/
+
 ## 現状
 
 | 主張 | 状態 |
@@ -147,6 +149,8 @@ $ python3 trbms.py --ascii '(0)(1…|1…)[2]'
 | `bm4.py` | Hunter の定義 1.1 から `trbms.py` とは独立に書いた BM4。テスト用 |
 | `bm4basic.py` | バシク氏の疑似 BASIC による BM4 のプログラムを Python に翻訳し、1 回の展開として実行する |
 | `test_trbms.py` | テスト |
+| `index.html`、`main.js`、`style.css` | Web 版の展開器 |
+| `trbms.js` | 展開規則の JavaScript 版。展開器用に `trbms.py` を移植したもの |
 
 ## テスト
 

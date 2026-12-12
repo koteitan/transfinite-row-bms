@@ -6,6 +6,8 @@ TRBMS is a Bashicu matrix system whose rows are indexed by the ordinals below $\
 
 The calibration is a **conjecture**. Nothing about the strength of the new part is proved here, and neither is its well-foundedness.
 
+**Expander on the web:** https://koteitan.github.io/transfinite-row-bms/
+
 ## Status
 
 | claim | status |
@@ -136,6 +138,8 @@ $ python3 trbms.py --ascii '(0)(1…|1…)[2]'
 | `bm4.py` | BM4 written from Hunter's Definition 1.1, independently of `trbms.py`, for the tests |
 | `bm4basic.py` | translates Bashicu's BM4 program in pseudo-BASIC into Python and runs one expansion |
 | `test_trbms.py` | the tests |
+| `index.html`, `main.js`, `style.css` | the expander on the web |
+| `trbms.js` | the expansion rule in JavaScript, a port of `trbms.py` for the expander |
 
 ## Tests
 

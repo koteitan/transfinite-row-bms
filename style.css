@@ -1,0 +1,119 @@
+:root {
+  color-scheme: dark;
+  --bg: #1a1a1a;
+  --fg: #d4d4d4;
+  --panel: #262626;
+  --border: #4a4a4a;
+  --accent: #6ab0f3;
+  --button: #333333;
+  --button-hover: #404040;
+}
+
+:root.light {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #1f1f1f;
+  --panel: #f4f4f4;
+  --border: #b8b8b8;
+  --accent: #1a5fb4;
+  --button: #e8e8e8;
+  --button-hover: #d8d8d8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+h1 { font-size: 1.1rem; margin: 0; font-weight: 600; }
+
+a { color: var(--accent); }
+
+main { padding: 1rem; max-width: 64rem; }
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+textarea {
+  flex: 1;
+  min-width: 0;
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", "Noto Sans Mono", monospace;
+  font-size: 1rem;
+  padding: 0.4rem;
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  resize: vertical;
+}
+
+button {
+  font: inherit;
+  padding: 0.35rem 0.9rem;
+  background: var(--button);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover { background: var(--button-hover); }
+
+.by {
+  white-space: nowrap;
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  padding-top: 0.35rem;
+}
+
+#bracket {
+  width: 4.5rem;
+  font: inherit;
+  padding: 0.2rem 0.3rem;
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+#help { font-size: 0.9rem; margin-top: 1.2rem; }
+#examples { font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace; }
+
+#menu { position: relative; }
+#menu-button { font-size: 1.2rem; padding: 0.15rem 0.6rem; }
+#menu-panel {
+  position: absolute;
+  right: 0;
+  top: 2.4rem;
+  z-index: 10;
+  min-width: 15rem;
+  padding: 0.6rem 0.8rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+#menu-panel[hidden] { display: none; }
+#menu-panel select { font: inherit; background: var(--bg); color: var(--fg); border: 1px solid var(--border); }
+
+@media (max-width: 40rem) {
+  .row:first-child { flex-wrap: wrap; }
+  .row:first-child textarea { flex-basis: 100%; }
+}
