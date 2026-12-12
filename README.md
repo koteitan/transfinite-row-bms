@@ -172,3 +172,10 @@ These are local properties. A lexicographic order on finite sequences is not wel
 2. **Lower bound** $\lvert Z_{k+1}\rvert\le o(\omega\cdot k)$. One way is to extend Goucher's translation of proofs into seeds and expansions.
 3. **Upper bound** $o(\omega\cdot k)\le\lvert Z_{k+1}\rvert$. $Z_{k+1}$ would have to prove the well-foundedness of every initial segment. hzyhhzy reads row $r$ as $\Sigma_{r+1}$-elementarity between levels of $L$. The rows from $\omega$ on would need a reading of the same kind that involves higher-type objects.
 4. **The strength may be too low.** The rows from $\omega$ on may repeat the construction of BMS only once above $\lvert Z_2\rvert$, and fail to reach $\lvert Z_3\rvert$. The only support for the design is the analogy with how second-order comprehension extends first-order arithmetic.
+
+## Sources and licenses
+
+- The expansion rule extends Hunter's Definition 1.1 ([Hunter](https://arxiv.org/abs/2307.04606)). `bm4.py` implements that definition; no code of other projects is included in it.
+- `bm4basic.py` runs Bashicu's BM4 program, which is not included here; see [koteitan/basmat](https://github.com/koteitan/basmat).
+- `.github/workflows/deploy.yml` is adapted from the starter workflow `pages/static.yml` of [actions/starter-workflows](https://github.com/actions/starter-workflows), Copyright (c) 2020 GitHub, under the MIT License. The license text is at the top of that file.
+- No code from [Goucher's repository](https://github.com/apgoucher/z2_eq_bm4), [hzyhhzy's repository](https://github.com/hzyhhzy/proof-theoretic-ordinal-results) or [BMS-Well-Ordering-Lean](https://github.com/EgoFakeFantasy/BMS-Well-Ordering-Lean) is included. They are cited for their results.

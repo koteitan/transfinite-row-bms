@@ -184,3 +184,10 @@ $ python3 test_trbms.py [--quick] [--basic PATH/TO/BM4.bas] [--jobs N]
 2. **下界 $\lvert Z_{k+1}\rvert\le o(\omega\cdot k)$：** Goucher による「証明から初期行列と展開への変換」を拡げるのが一つの方法です。
 3. **上界 $o(\omega\cdot k)\le\lvert Z_{k+1}\rvert$：** $Z_{k+1}$ が各切片の整礎性を証明する必要があります。hzyhhzy は、行 $r$ を $L$ の階層の間の $\Sigma_{r+1}$-初等性と読んでいます。$\omega$ 以上の行には、高い型の対象を含む同種の読み方が必要です。
 4. **強さが足りない可能性：** $\omega$ 以上の行は、$\lvert Z_2\rvert$ の上で BMS の構成を 1 回やり直すだけで、$\lvert Z_3\rvert$ に届かないかもしれません。設計の根拠は、「2 階の内包が 1 階算術を拡げる仕方」との類推だけです。
+
+## 出典とライセンス
+
+- 展開規則は、Hunter の定義 1.1 を拡張したものです（[Hunter](https://arxiv.org/abs/2307.04606)）。`bm4.py` はその定義を実装したもので、他のプロジェクトのコードは含みません。
+- `bm4basic.py` は、バシク氏の BM4 のプログラムを実行します。そのプログラムはこのリポジトリに含めていません（[koteitan/basmat](https://github.com/koteitan/basmat) を参照）。
+- `.github/workflows/deploy.yml` は、[actions/starter-workflows](https://github.com/actions/starter-workflows) の `pages/static.yml` を改変したものです。原著作物は Copyright (c) 2020 GitHub で、MIT ライセンスです。ライセンス文はそのファイルの先頭にあります。
+- [Goucher のリポジトリ](https://github.com/apgoucher/z2_eq_bm4)、[hzyhhzy のリポジトリ](https://github.com/hzyhhzy/proof-theoretic-ordinal-results)、[BMS-Well-Ordering-Lean](https://github.com/EgoFakeFantasy/BMS-Well-Ordering-Lean) のコードは含みません。これらは結果を引用しているだけです。
